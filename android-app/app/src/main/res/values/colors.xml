@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_canvas">#FAF7F6</color>
+    <color name="bg_elevated">#FFFFFF</color>
+    <color name="bg_subtle">#F2ECEA</color>
+    <color name="bg_hover">#EAE2DF</color>
+    <color name="bg_glass">#EBFFFFFF</color>
+    <color name="text_main">#151218</color>
+    <color name="text_muted">#554E5D</color>
+    <color name="text_subtle">#7D7586</color>
+    <color name="border_color">#17151218</color>
+    <color name="border_strong">#2E151218</color>
+    <color name="accent">#E12653</color>
+    <color name="accent_soft">#14E12653</color>
+    <color name="accent_border">#47E12653</color>
+    <color name="accent_ink">#FFFFFF</color>
+    <color name="gradient_start">#FD297B</color>
+    <color name="gradient_mid">#FF5864</color>
+    <color name="gradient_end">#FF655B</color>
+    <color name="pos_text">#047857</color>
+    <color name="pos_bg">#1F10B981</color>
+    <color name="neg_text">#BE123C</color>
+    <color name="neg_bg">#1FF43F5E</color>
+    <color name="ring_track">#14151218</color>
+    <color name="ophiuchus_cyan">#00BCD4</color>
+</resources>

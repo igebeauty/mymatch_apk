@@ -1,0 +1,1 @@
+Initial native Android release (v1.0.0) featuring the 13th sign identity, interactive zodiac wheel, birthday finder, partner compatibility readings across 16 languages, Light/Dark themes, and full offline support.

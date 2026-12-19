@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" width="1024" height="500">
+  <defs>
+    <radialGradient id="bgGlowTopRight" cx="88%" cy="8%" r="58%">
+      <stop offset="0%" stop-color="#E12653" stop-opacity="0.34" />
+      <stop offset="50%" stop-color="#FF5864" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0D0C10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="bgGlowBottomLeft" cx="14%" cy="94%" r="56%">
+      <stop offset="0%" stop-color="#FF655B" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#FD297B" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0D0C10" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00BCD4" stop-opacity="0.24" />
+      <stop offset="65%" stop-color="#0097A7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#00BCD4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FD297B" />
+      <stop offset="50%" stop-color="#FF5864" />
+      <stop offset="100%" stop-color="#FF655B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Base Dark Obsidian Canvas -->
+  <rect width="1024" height="500" fill="#131117" />
+  <rect width="1024" height="500" fill="url(#bgGlowTopRight)" />
+  <rect width="1024" height="500" fill="url(#bgGlowBottomLeft)" />
+
+  <!-- Subtle Cyan Halo & 13th Sign Emblem (Ophiuchus) -->
+  <circle cx="292" cy="250" r="146" fill="url(#cyanAura)" />
+  <g transform="translate(182, 140) scale(0.4296875)">
+    <circle cx="256" cy="256" r="236" fill="#0097A7" />
+    <circle cx="249" cy="249" r="222" fill="#00BCD4" />
+    <path
+      d="M 88 184 A 178 178 0 0 1 214 78"
+      fill="none"
+      stroke="#FFFFFF"
+      stroke-opacity="0.34"
+      stroke-width="26"
+      stroke-linecap="round"
+    />
+    <path
+      d="M 168 128 L 168 296 A 88 88 0 0 0 344 296 L 344 128"
+      fill="none"
+      stroke="#FAFAFA"
+      stroke-width="40"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+    <path
+      d="M 106 246 C 154 206, 206 208, 256 220 C 306 232, 356 232, 396 200"
+      fill="none"
+      stroke="#FAFAFA"
+      stroke-width="40"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </g>
+
+  <!-- Title & Tagline -->
+  <text
+    x="442"
+    y="246"
+    fill="#FAF7F6"
+    font-family="Outfit, Plus Jakarta Sans, DejaVu Sans, sans-serif"
+    font-size="84"
+    font-weight="800"
+    letter-spacing="-1.5"
+  >My Match</text>
+
+  <rect x="444" y="276" width="96" height="5" rx="2.5" fill="url(#accentRule)" />
+
+  <text
+    x="444"
+    y="322"
+    fill="#D6CFD9"
+    font-family="Plus Jakarta Sans, DejaVu Sans, sans-serif"
+    font-size="31"
+    font-weight="500"
+  >Zodiac Partner Compatibility</text>
+</svg>

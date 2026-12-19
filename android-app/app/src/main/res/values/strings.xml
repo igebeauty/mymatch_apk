@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Match</string>
+    <string name="share_match">Share</string>
+    <string name="previous_sign">Previous zodiac sign</string>
+    <string name="next_sign">Next zodiac sign</string>
+    <string name="offline_external_link_notice">You are offline. External links require internet access, while all zodiac readings work offline.</string>
+    <string name="no_browser_notice">No web browser found to open this link.</string>
+    <string name="birth_month_label">Birth month</string>
+    <string name="birth_day_label">Birth day</string>
+    <string name="share_chooser_title">Share zodiac match</string>
+    <string name="share_home_template">Discover your zodiac sign and top three romantic matches with My Match: https://partner.ige.beauty/</string>
+    <string name="share_matches_template">%1$s — %2$s (%3$s)\nTop matches: %4$s\n\nExplore in My Match: https://partner.ige.beauty/?view=matches&amp;sign=%5$s</string>
+    <string name="share_partner_template">%1$s &amp; %2$s (%3$d%% Match)\n%4$s\n\n%5$s: %6$s\n\nMy Match: https://partner.ige.beauty/?view=partner&amp;sign=%7$s&amp;partner=%8$s</string>
+    <string name="footer_copyright">© My Match %1$d</string>
+    <string name="cd_x">X (@beauty_ige)</string>
+    <string name="cd_bluesky">Bluesky (@ige.bsky.social)</string>
+    <string name="cd_website">ige.beauty</string>
+    <string name="cd_brand_home">My Match Home</string>
+    <string name="error_data_load">Unable to load offline zodiac data. Please reinstall the app.</string>
+</resources>

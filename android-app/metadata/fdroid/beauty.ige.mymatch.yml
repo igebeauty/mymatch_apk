@@ -1,0 +1,42 @@
+Categories:
+  - Reading
+  - Lifestyle
+License: MIT
+AuthorName: My Match (ige.beauty)
+AuthorEmail: info@ige.beauty
+WebSite: https://partner.ige.beauty/
+# TODO: Set SourceCode and IssueTracker URLs before submitting merge request to fdroiddata
+SourceCode: https://github.com/OWNER_TBD/my-match-android
+IssueTracker: https://github.com/OWNER_TBD/my-match-android/issues
+Changelog: https://github.com/OWNER_TBD/my-match-android/releases
+
+AutoName: My Match
+Description: |
+  Discover your zodiac sign and explore your three finest romantic partner
+  matches completely offline.
+
+  Features:
+  * Interactive 3D-style zodiac wheel across all 12 sun signs
+  * Birthday finder to look up your sign by birth month and day
+  * Top 3 ranked partner matches with compatibility scores and harmony notes
+  * 5 positive traits and 5 shadow traits for every zodiac sign
+  * 12-sign explorer to check compatibility with any pairing
+  * 16 languages with full Arabic right-to-left (RTL) support
+  * System, Light, and Dark themes
+  * 100% offline with zero ads, zero trackers, and no internet permission required
+
+RepoType: git
+Repo: https://github.com/OWNER_TBD/my-match-android.git
+
+Builds:
+  - versionName: 1.0.0
+    versionCode: 1
+    commit: v1.0.0
+    subdir: android-app/app
+    gradle:
+      - fdroid
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 1.0.0
+CurrentVersionCode: 1
